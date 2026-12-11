@@ -3,7 +3,7 @@ name: mcte-apache-test
 hosts:
   - name: apache
     base_box:
-      image: Ubuntu-Apache-WebServer
+      image: Ubuntu-Apache-WebServer-v1.1
       mgmt_user: ubuntu
     flavor: mcte.webdashboard
 
